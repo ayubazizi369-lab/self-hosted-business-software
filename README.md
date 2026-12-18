@@ -49,12 +49,40 @@ Get both self-hosted Next.js business apps together (normally $128 separately):
 
 ---
 
-### 3. [Kids Learning App Template: Android Kotlin + Jetpack Compose ($49)](https://payhip.com/b/KHRyC)
+### 3. [EduCore: Self-Hosted School Management System ($69)](https://payhip.com/b/HmnZT)
+
+![EduCore Preview](images/educore-preview.png)
+
+- Complete self-hosted school office for academics, attendance, fees, exams, and family portals
+- Role-based access control for Admin, Teacher, Student, and Parent with hashed passwords and HTTP-only session cookies
+- Student directory, classes, sections, subjects, teacher assignments, and weekly timetable builder
+- Daily attendance tracking, fee structures, invoices, overdue tracking, and print-ready receipts
+- Examinations with automatic percentage and letter grades plus printable student report cards
+- CSV import/export, SQLite backup and restore, optional PostgreSQL support, and Docker Compose
+- **Get EduCore:** [https://payhip.com/b/HmnZT](https://payhip.com/b/HmnZT)
+
+---
+
+### 4. [StaffGrid: Self-Hosted HR, Attendance & Payroll System ($69)](https://payhip.com/b/YWFd7)
+
+![StaffGrid Preview](images/staffgrid-preview.png)
+
+- Self-hosted HR, attendance, leave management, and monthly payroll workspace for small and mid-sized teams
+- Server-enforced role-based access for Admin, HR Manager, and Employee self-service portal
+- Employee directory, department management, daily clock-in/clock-out, and monthly attendance calendar
+- Leave types, balances, employee requests, and HR approve/reject workflow with notes
+- Monthly payroll runs with base salary, bonuses, deductions, unpaid-leave adjustments, and downloadable PDF payslips
+- Headcount, attendance, and payroll CSV reports, SQLite backup and restore, PostgreSQL guide, and Docker Compose
+- **Get StaffGrid:** [https://payhip.com/b/YWFd7](https://payhip.com/b/YWFd7)
+
+---
+
+### 5. [Kids Learning App Template: Android Kotlin + Jetpack Compose ($49)](https://payhip.com/b/KHRyC)
 
 ![Kids Learning App Preview](images/kids-app-preview.png)
 
 - 100% offline, ad-free Android app template for ages 2 to 6 (no `INTERNET` permission, no tracking SDKs)
-- 5 learning modules: ABC Letters, Numbers (1–20), Colors & Shapes, Canvas Tracing, and Quiz with local star rewards
+- 5 learning modules: ABC Letters, Numbers (1 to 20), Colors & Shapes, Canvas Tracing, and Quiz with local star rewards
 - Reskinning via a single JSON file (`content_config.json`), English and Spanish included
 - Built-in Android Text-to-Speech and Parent Gate protecting Settings
 - **Try Free Demo APK (compiled app only, no source code):** [https://payhip.com/b/A2fpa](https://payhip.com/b/A2fpa)
